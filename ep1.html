@@ -659,7 +659,7 @@ $("#back").onclick=()=>toast("작품홈은 예시 화면이라 없어요");
 $("#noteBtn").onclick=()=>toast("감상노트는 준비 중이에요");
 $("#listenBtn").onclick=()=>toast("듣기모드는 준비 중이에요");
 $("#prevEp").onclick=()=>toast("1화가 첫 화예요");
-$("#nextEp").onclick=$("#nextCard").onclick=()=>{location.href="index.html"};
+$("#nextEp").onclick=$("#nextCard").onclick=()=>{location.href="ep2.html"};
 $("#homeBtn").onclick=()=>toast("작품홈은 예시 화면이라 없어요");
 $("#toEnd").onclick=()=>{if(HAS_CHOICE&&!choice){if(scrollMode)vp.scrollTo({top:$("#choice").offsetTop-80,behavior:"smooth"});else go(choicePage());nudge();return}if(scrollMode){vp.scrollTo({top:end.offsetTop,behavior:"smooth"});return}refresh();go(pages-1);showEnd(true)};
 $("#firstBtn").onclick=()=>{if(scrollMode){vp.scrollTop=0;updScroll();return}showEnd(false,false);go(0,false)};
