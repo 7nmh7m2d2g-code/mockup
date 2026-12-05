@@ -653,7 +653,7 @@ async function dgFonts(){try{await Promise.all(['500 40px "KoPubWorld Batang Med
 function dgFileSave(cv,name){const a=document.createElement("a");a.download=name;try{a.href=cv.toDataURL("image/png")}catch(e){toast("이 브라우저에선 저장이 막혀 있어요");return}document.body.appendChild(a);a.click();a.remove()}
 function dgDownload(cv,name){
   cv.toBlob(b=>{let f=null;try{f=new File([b],name,{type:"image/png"})}catch(e){}
-    if(f&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f]}).catch(err=>{if(err&&err.name!=="AbortError")dgFileSave(cv,name)})}
+    if(f&&matchMedia("(pointer:coarse)").matches&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f]}).catch(err=>{if(err&&err.name!=="AbortError")dgFileSave(cv,name)})}
     else dgFileSave(cv,name)},"image/png")}
 const DGM='"KoPubWorld Batang Medium",serif',DGL='"KoPubWorld Batang Light",serif',DGS='-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif';
 async function dgSaveCard(k){
